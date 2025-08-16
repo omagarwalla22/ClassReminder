@@ -1,0 +1,19 @@
+{
+  "name": "class-timetable-reminder-backend",
+  "version": "1.0.0",
+  "description": "Express backend for Class Timetable Reminder with JSON storage and email reminders.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "nodemailer": "^6.10.1",
+    "uuid": "^9.0.1"
+  }
+}
